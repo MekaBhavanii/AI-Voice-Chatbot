@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Voice Chatbot</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 50px;
+            background: #111;
+            color: white;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 10px;
+            border: none;
+            background: #00adb5;
+            color: white;
+            cursor: pointer;
+        }
+
+        #chatbox {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎤 AI Voice Chatbot</h1>
+
+<button onclick="startListening()">🎙 Speak</button>
+
+<div id="chatbox">
+    <p id="userText"></p>
+    <p id="botReply"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
